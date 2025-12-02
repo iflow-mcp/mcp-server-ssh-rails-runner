@@ -1,8 +1,11 @@
 {
-  "name": "mcp-server-ssh-rails-runner",
+  "name": "@iflow-mcp/mcp-server-ssh-rails-runner",
   "version": "0.1.0",
   "description": "MCP server for remote Rails code execution via SSH",
   "main": "build/index.js",
+  "bin": {
+    "mcp-server-ssh-rails-runner": "build/index.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc",
